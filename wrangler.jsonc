@@ -1,0 +1,14 @@
+// Cloudflare Workers config: serves the built site in _site as static assets.
+// https://developers.cloudflare.com/workers/static-assets/
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "benogle-com",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./_site",
+    // /about serves about.html, and /about.html redirects to /about.
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "preview_urls": true
+}

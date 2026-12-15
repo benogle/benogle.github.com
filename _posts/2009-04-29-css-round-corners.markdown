@@ -62,6 +62,7 @@ top of each other and we have a well-emulated round corner. First I'll show, the
 <b class="b3f">&nbsp;</b>
 <b class="b4f">&nbsp;</b>
 <div class="contentf"><div>Do you want round fill??</div></div>
+
 <b class="b4f">&nbsp;</b>
 <b class="b3f">&nbsp;</b>
 <b class="b2f">&nbsp;</b>
@@ -121,6 +122,7 @@ And the result
 <b class="b3fc">&nbsp;</b>
 <b class="b4fc">&nbsp;</b>
 <div class="contentf"><div>Each bold tag class is a separate color. The box doesn't look round here, eh?</div></div>
+
 <b class="b4fc">&nbsp;</b>
 <b class="b3fc">&nbsp;</b>
 <b class="b2fc">&nbsp;</b>
@@ -135,6 +137,7 @@ content definitions.
 <b class="b3">&nbsp;</b>
 <b class="b4">&nbsp;</b>
 <div class="contentb"><div>A border perhaps?</div></div>
+
 <b class="b4">&nbsp;</b>
 <b class="b3">&nbsp;</b>
 <b class="b2">&nbsp;</b>
@@ -169,6 +172,7 @@ header. Well, it turns out thats not very difficult, either.
 <b class="b4t">&nbsp;</b>
 <div class="headt"><h3>Here is your Header!</h3></div>
 <div class="contentt"><div>Look ma, no images!</div></div>
+
 <b class="b4bt">&nbsp;</b>
 <b class="b3bt">&nbsp;</b>
 <b class="b2bt">&nbsp;</b>

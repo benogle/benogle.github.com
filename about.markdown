@@ -17,12 +17,10 @@ Before Atom, I was a Founder of [Easel.io](http://easel.io), which was acquired 
 
 <div class="contact-form">
   <form action="https://send.pageclip.co/39QJaRf6wE5EYbNALen8k0cvjwFmQCbF/contact" class="pageclip-form form" method="post">
-
     <div class="form-group">
       <label for="email">Your Email</label>
       <input type="email" name="email" id="email" placeholder="you@omg.com" required />
     </div>
-
     <div class="form-group">
       <label for="dinosaur">Favorite Dinosaur</label>
       <select name="dinosaur" id="dinosaur" required>
@@ -41,12 +39,10 @@ Before Atom, I was a Founder of [Easel.io](http://easel.io), which was acquired 
         <option value="Velociraptors">Velociraptors</option>
       </select>
     </div>
-
     <div class="form-group">
       <label for="body">What's up?</label>
       <textarea name="body" id="body" rows="4" required></textarea>
     </div>
-
     <div class="form-group">
       <button type="submit" class="button pageclip-form__submit">
         <span>
@@ -54,7 +50,7 @@ Before Atom, I was a Founder of [Easel.io](http://easel.io), which was acquired 
         </span>
       </button>
     </div>
-  </form>
+</form>
 </div>
 <script src="https://s.pageclip.co/v1/pageclip.js" charset="utf-8"></script>
 <!-- orrrrrrr you can email me at human@benogle.com -->
