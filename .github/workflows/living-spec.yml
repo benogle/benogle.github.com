@@ -1,0 +1,63 @@
+# Managed by Living Spec. Replaced on update; do not edit.
+name: Living Spec
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+  # Every push starts this workflow, and both jobs skip unless the push is to the default branch.
+  push:
+
+permissions:
+  contents: read
+
+jobs:
+  # On every pull request, and again on the default branch: two pull requests that each passed can
+  # merge into something neither had alone, such as the same spec id twice.
+  living-spec-check:
+    if: github.event_name == 'pull_request' || github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check docs against the Living Spec rules
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          if [ -n "$BASE_REF" ]; then
+            printf '%s' "$PR_BODY" > "$RUNNER_TEMP/pr-body.md"
+            node .livingspec/check.mts --base "origin/$BASE_REF" --pr-body-file "$RUNNER_TEMP/pr-body.md"
+          else
+            node .livingspec/check.mts
+          fi
+
+  # After each merge, move new decision files into the log. One run at a time, so the log has a single
+  # writer and no two decisions take the same number.
+  living-spec-fold:
+    if: github.event_name == 'push' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: living-spec-fold
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Fold merged decisions into the log
+        run: |
+          node .livingspec/fold.mts
+          if [ -z "$(git status --porcelain)" ]; then exit 0; fi
+          node .livingspec/check.mts
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Fold decisions into the log"
+          # The push fails when the branch moved, and the next merge folds. It also fails when the
+          # branch is protected, and then the weekly audit folds in its pull request.
+          git push || echo "::warning::The fold was not pushed. The next merge or the weekly audit folds."
