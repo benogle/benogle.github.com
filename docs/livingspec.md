@@ -10,12 +10,12 @@ spec_paths:
 behavior_paths:
   - "*.html"
   - "*.markdown"
-  - _config.yml
-  - CNAME
-  - Gemfile
-  - Gemfile.lock
+  - eleventy.config.js
+  - wrangler.jsonc
+  - package.json
+  - package-lock.json
+  - lib/**
   - _layouts/**
-  - _plugins/**
   - _posts/**
   - projects/**
   - css/**
@@ -24,7 +24,7 @@ behavior_paths:
 behavior_ignore:
   - "**/README.md"
 notes:
-  - _plugins/README.md
+  - lib/README.md
 docs_ignore:
   - node_modules/**
   - _site/**

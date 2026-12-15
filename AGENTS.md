@@ -1,9 +1,9 @@
 # benogle.com
 
-Ben's personal site: a Jekyll site built and hosted by GitHub Pages from `master`. How to run it locally and deploy it is in [README.md](README.md).
+Ben's personal site: built with Eleventy and served by Cloudflare Workers static assets, deployed from `master`. How to run it locally and deploy it is in [README.md](README.md).
 
 - Before opening a PR, run `node .livingspec/check.mts` (Node 22.18 or newer).
-- Repo docs (`docs/`, `README.md`, `AGENTS.md`, `CLAUDE.md`) are excluded from the built site in `_config.yml`. Keep a new root-level doc out of the site the same way.
+- Repo docs (`docs/`, `README.md`, `AGENTS.md`, `CLAUDE.md`) are excluded from the built site by the ignore list in `eleventy.config.js`. Keep a new root-level doc out of the site the same way.
 
 <!-- living-spec:start -->
 
