@@ -5,7 +5,7 @@ Ben Ogle's personal site. Built with [Eleventy](https://www.11ty.dev/) and serve
 
 ## Develop
 
-Needs Node 22 or newer.
+Needs Node 26 or newer (`.nvmrc`).
 
 ```
 npm install
