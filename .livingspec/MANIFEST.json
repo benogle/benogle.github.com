@@ -1,0 +1,24 @@
+{
+  "version": "0.4.0",
+  "files": {
+    ".livingspec/VERSION": "40b8eb4000a913a7791090535f291d3d369874162a89ef3c9e3d4e887a1b9e79",
+    ".livingspec/RULES.md": "19e2bb7d40cfaf3b58c3b3b339657055226c74ca22adfa3e2ce3084d64c14c06",
+    ".livingspec/check.mts": "0e839eec09a44f919f6d31bc925f15484604b49ef4304f963432489458f9fb45",
+    ".livingspec/fold.mts": "5a88a1f8a9369c08341d9fdf1b445b23eb9e8bafc6513c41bd7a67e6456af72b",
+    ".livingspec/review.md": "ca02fd1aab2f2522a53fa402c83941451f742a52b741e82782db1d212cc8848b",
+    ".livingspec/templates/spec-area.md": "d2f1d88152c966dc916c0815d40d01fd373e29148f0ca9d501c83fc6748076ab",
+    ".livingspec/templates/architecture-note.md": "61ed2238ccc69585a3138fe3d470d5e2ca66c7e0c6c46d4328b0da643f6f4e57",
+    ".livingspec/templates/decision.md": "2e90d4a9b8ee16090aa897ae501aecfc523c9fe36a70111719070a6f937378b0",
+    ".livingspec/templates/project-doc.md": "84d320e2a3d1d90b0db25108a990b1fc3b2ff3475c83622c01376e18c81c0756",
+    ".livingspec/templates/product-page.md": "2992ab0a291565971cf7b4f3524220e7a071353b498917924f08dbf260847919",
+    ".livingspec/templates/spec-readme.md": "b463bda257094fe46fdcc8d87f0722757ebfef0c164d7727560a9e849feb0434",
+    ".livingspec/templates/map.md": "b70bda23e1c6a9970037d937265ddf358250a722523b49af078838c15b649bbe",
+    ".claude/skills/spec-adopt/SKILL.md": "8503980f2b2bfc3b33325acadafbb49e38c311d713a39472ba05b1f249a35a85",
+    ".claude/skills/spec-audit/SKILL.md": "62d4e68014ef7938b57c26411768a3e339c002384238b6ade88e67509c5f29fb",
+    ".claude/skills/spec-land/SKILL.md": "34b05ab05122247281c342a8159401cd3a91200d76249d984f9ea5e2569382d0",
+    ".claude/skills/spec-shape/SKILL.md": "c652d6d3ab28841106af62ceb64b137983f88e24a7bf411ea51194649ae31c3e",
+    ".claude/skills/spec-tune/SKILL.md": "d7ad7efd9d4455bdbd150defe6633dc26bbeaf6aa1b4e257abd01a77333edd08",
+    ".github/workflows/living-spec.yml": "e2066d39e3681b85727c62356fd30a7068e2bd05a089862788a635c09f59c773"
+  },
+  "agentsBlock": "c8cc1ca7790e71d265e4776c4b26659fe0f19aa6b9a3f604d50692ecbc050a20"
+}

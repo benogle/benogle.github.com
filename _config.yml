@@ -12,3 +12,14 @@ highlighter: rouge
 markdown:    kramdown
 permalink:   date
 redirects:   true
+
+# Repo docs and tooling, not site pages.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - README.md
+  - AGENTS.md
+  - CLAUDE.md
+  - docs
