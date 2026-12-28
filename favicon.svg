@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .hex { fill: #333; stroke: #333 }
+    .b { fill: #fff }
+    @media (prefers-color-scheme: dark) {
+      .hex { fill: #fff; stroke: #fff }
+      .b { fill: #333 }
+    }
+  </style>
+  <path class="hex" stroke-width="4" stroke-linejoin="round" d="M32 2 58 17v30L32 62 6 47V17z"/>
+  <path class="b" fill-rule="evenodd" d="M20 14h14q10 0 10 9v3q0 4-4 5.5 5 1.5 5 6.5v3q0 9-10 9H20zM28 21v7.5h5q3 0 3-3v-1.5q0-3-3-3zM28 35v8h5.5q3 0 3-3v-2q0-3-3-3z"/>
+</svg>

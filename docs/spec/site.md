@@ -29,6 +29,8 @@ What every page of benogle.com shares, so the site reads as one place whichever 
 
 - **SITE-10** An address with no page shows a "Page not found" page, in the site's look, with links to the home and projects pages.
 
+- **SITE-11** Every page has a browser tab icon: Ben's hexagon "B" mark, a dark hexagon with a white letter. The colors swap when the visitor's device is in dark mode and the browser supports it. The same mark is the icon when a phone saves the site to its home screen.
+
 ## Limits
 
 None yet.

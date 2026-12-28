@@ -23,7 +23,7 @@ Then open `http://localhost:8080`.
 - `*.markdown`, `projects/`, `index.html`, `posts.html`: pages, served at the same path without the extension.
 - `published: false` in a page's or post's front matter keeps it in the repo but off the site.
 - `_layouts/`: page templates (Liquid).
-- `css/`, `js/`, `images/`: copied to the site as-is.
+- `css/`, `js/`, `images/`, and the icon files at the root: copied to the site as-is.
 - `lib/`: build helpers (code highlighting, heading ids).
 - `eleventy.config.js`: build config. `wrangler.jsonc`: Cloudflare config.
 
