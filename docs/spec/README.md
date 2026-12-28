@@ -8,7 +8,7 @@ None yet.
 
 ## Areas
 
-- [Site-wide](site.md) (SITE): the header, page titles, fonts, small screens and analytics that every page shares.
+- [Site-wide](site.md) (SITE): the header, page titles, fonts and small screens that every page shares.
 - [Home](home.md) (HOME): the landing page.
 - [Posts](posts.md) (POST): the list of posts and a single post's page.
 - [About and contact](about.md) (ABOUT): who Ben is, and the contact form.

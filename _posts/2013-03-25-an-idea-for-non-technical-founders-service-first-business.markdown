@@ -6,7 +6,6 @@ type: post
 published: true
 description: Non-technical founders often want to start businesses that rely heavily on a technical co-founder they dont have. I have an idea for these founders, try a service-first business instead.
 keywords: startup, founder, co-founder, non-technical, technical
-comments: true
 ---
 
 Over the past several months I have been having a lot of conversations with non-technical folks who want to start, or are starting a company. I’m drawn to these conversations for the difference in perspective. I’m technical and I admittedly tend to have a build-first mindset -- build out neat ideas first, ask questions later. But I’ve noticed an interesting pattern:

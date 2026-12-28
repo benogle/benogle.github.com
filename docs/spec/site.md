@@ -23,8 +23,6 @@ What every page of benogle.com shares, so the site reads as one place whichever 
 
 - **SITE-6** Every standalone page, which is every page but the home page and posts, ends with a "Back to BenOgle.com" link to the home page.
 
-- **SITE-7** Every page loads a page-view analytics tracker.
-
 - **SITE-8** The site is served over HTTPS.
 
 - **SITE-9** A page's address has no extension, such as /about. The old address ending in .html, such as /about.html, sends the visitor on to it, and links between pages use the address without the extension.
@@ -41,4 +39,4 @@ None yet.
 
 ## Retired ids
 
-None.
+SITE-7
