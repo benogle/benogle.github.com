@@ -32,6 +32,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("css");
   eleventyConfig.addPassthroughCopy("js");
   eleventyConfig.addPassthroughCopy("images");
+  for (const icon of ["favicon.ico", "favicon.svg", "apple-touch-icon.png"]) {
+    eleventyConfig.addPassthroughCopy(icon);
+  }
 
   // Every page keeps the URL it had under Jekyll: about.markdown -> /about.html
   eleventyConfig.addGlobalData("permalink", () => (data) =>
