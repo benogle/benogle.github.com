@@ -104,7 +104,7 @@ a#mark:hover img{
 /* POSTS */
 
 #post { position: relative; }
-#index a, #post a, #dsq-account-dropdown a, .about-block a {
+#index a, #post a, .about-block a {
   color: #000;
   text-decoration: none;
   background: #f7fa85;
@@ -112,8 +112,7 @@ a#mark:hover img{
   -moz-border-radius: 3px;
 }
 #post a:hover,
-#index a:hover,
-#dsq-account-dropdown a:hover {
+#index a:hover {
   text-decoration: underline;
 }
 
@@ -155,10 +154,6 @@ a#mark:hover img{
   right: -115px;
   bottom: 10px;
 }
-
-#comments{ padding: 1px 0; position: relative; }
-
-#dsq-footer{ display: none; }
 
 @media screen and (max-width: 760px) {
   #post .date{

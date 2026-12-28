@@ -53,4 +53,3 @@ Before Atom, I was a Founder of [Easel.io](http://easel.io), which was acquired 
 </form>
 </div>
 <script src="https://s.pageclip.co/v1/pageclip.js" charset="utf-8"></script>
-<!-- orrrrrrr you can email me at human@benogle.com -->

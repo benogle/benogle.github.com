@@ -19,8 +19,6 @@ Ben's writing. Most of it is years old and no longer current, so only a post Ben
 
 - **POST-5** Below that, every post shows an about block: "Ben Ogle is a Designer & Developer based in San Francisco.", with Ben's photo beside it. On narrow screens the photo is hidden.
 
-- **POST-6** A post that turns comments on shows a comment thread under the about block. Other posts show none.
-
 - **POST-7** A post's date is shown even when it is in the future, and a post with a future date is published like any other.
 
 - **POST-8** A post's old WordPress address, /year/month/day/title/, sends the visitor on to the post.
@@ -37,4 +35,4 @@ None yet.
 
 ## Retired ids
 
-POST-1.
+POST-1, POST-6.
