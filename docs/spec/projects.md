@@ -11,7 +11,7 @@ Shows Ben's current projects, with a line on each so a visitor can tell what it 
 
 ## Behavior
 
-- **PROJ-1** The projects page lists three projects in this order: TinkerTape, Pageclip, and Tipple & Nosh. Each has a short description, and its name links to its own site.
+- **PROJ-1** The projects page opens with a line saying these are the projects of Ben's that are on the internet, then lists three projects in this order: TinkerTape, Pageclip, and Tipple & Nosh. Each has a short description, and its name links to its own site.
 
 ## Limits
 
