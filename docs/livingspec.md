@@ -21,6 +21,8 @@ behavior_paths:
   - css/**
   - js/**
   - images/**
+  - favicon.*
+  - apple-touch-icon.png
 behavior_ignore:
   - "**/README.md"
 notes:
