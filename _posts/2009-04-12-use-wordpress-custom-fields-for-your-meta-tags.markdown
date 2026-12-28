@@ -3,7 +3,7 @@ layout: post
 title: Use Wordpress custom fields for your meta tags
 status: publish
 type: post
-published: true
+published: false
 archived: true
 description: A simple way to add the keywords and description meta tags to your WordPress theme using custom fields.
 keywords: meta tags, wordpress, custom fields, theme, keywords, description

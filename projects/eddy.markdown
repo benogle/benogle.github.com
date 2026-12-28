@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Eddy The Civic
+published: false
 description: Ben Ogle builds things. Here are his projects.
 keywords: Ben Ogle
 ---

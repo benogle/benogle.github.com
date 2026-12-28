@@ -3,7 +3,7 @@ layout: post
 title: Scriptb; organizing your JavaScript/CSS into modules
 status: publish
 type: post
-published: true
+published: false
 description: Organize your js into modules with scriptb in python.
 keywords: python, javascript, modules
 comments: true

@@ -11,11 +11,9 @@ The first page a visitor sees. It says who Ben is in one line and points to ever
 
 ## Behavior
 
-- **HOME-1** The home page reads "Hi. I'm Ben Ogle." and "I write code in San Francisco.", with a link to the about page.
+- **HOME-1** The home page reads "Hi. I'm Ben Ogle." and "I build software products in San Francisco.", with a link to the about page.
 
-- **HOME-2** It links, as large headings, to the projects page, Ben's GitHub profile and the posts page.
-
-- **HOME-3** Below the links it lists every post that isn't archived, newest first, each as its title linked to the post with its date beside it.
+- **HOME-2** It links, as large headings, to the projects page and Ben's GitHub profile.
 
 ## Limits
 
@@ -27,4 +25,4 @@ None yet.
 
 ## Retired ids
 
-None.
+HOME-3.

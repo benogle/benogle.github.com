@@ -3,7 +3,7 @@ layout: post
 title: Sync your contacts between your Mac and LG phone
 status: publish
 type: post
-published: true
+published: false
 archived: true
 description: Steps to sync your LG Verizon phone's contacts with your mac and iPhone. Specifically your LG-VX8350.
 keywords: mac, lg, verizon, vx8350, iphone, contacts, phonebook, address book, vcard
