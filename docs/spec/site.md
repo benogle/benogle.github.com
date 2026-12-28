@@ -27,7 +27,7 @@ What every page of benogle.com shares, so the site reads as one place whichever 
 
 - **SITE-9** A page's address has no extension, such as /about. The old address ending in .html, such as /about.html, sends the visitor on to it, and links between pages use the address without the extension.
 
-- **SITE-10** An address with no page shows a "Page not found" page, in the site's look, with links to the posts and projects pages.
+- **SITE-10** An address with no page shows a "Page not found" page, in the site's look, with links to the home and projects pages.
 
 ## Limits
 

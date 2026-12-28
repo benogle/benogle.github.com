@@ -7,11 +7,9 @@ prefix: POST
 
 ## Purpose
 
-Ben's writing, kept online so old links keep working. Most posts are years old and marked archived, so the home page shows only the current ones.
+Ben's writing. Most of it is years old and no longer current, so only a post Ben still likes is on the web, and it is [unlisted](unlisted.md).
 
 ## Behavior
-
-- **POST-1** The posts page lists every post in two groups, newest first: "Current-ish" for posts that aren't archived and "Old" for posts that are. Each shows its title, linked to the post, and its date.
 
 - **POST-2** A post's address is built from its date and title, as /year/month/day/title. The same address ending in .html or a trailing slash sends the visitor on to it.
 
@@ -25,6 +23,8 @@ Ben's writing, kept online so old links keep working. Most posts are years old a
 
 - **POST-8** A post's old WordPress address, /year/month/day/title/, sends the visitor on to the post.
 
+- **POST-9** The posts page and every post Ben has taken down have no page: their old addresses show the "Page not found" page.
+
 ## Limits
 
 None yet.
@@ -35,4 +35,4 @@ None yet.
 
 ## Retired ids
 
-POST-6
+POST-1, POST-6.

@@ -24,6 +24,11 @@ export default function (eleventyConfig) {
     eleventyConfig.ignores.add(glob);
   }
 
+  // `published: false` in a page's front matter keeps its source here but off the site.
+  eleventyConfig.addPreprocessor("unpublished", "*", (data) => {
+    if (data.published === false) return false;
+  });
+
   eleventyConfig.addPassthroughCopy("css");
   eleventyConfig.addPassthroughCopy("js");
   eleventyConfig.addPassthroughCopy("images");

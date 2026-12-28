@@ -3,7 +3,7 @@ layout: post
 title: Old School CSS Round Corners
 status: publish
 type: post
-published: true
+published: false
 archived: true
 description: CSS2 rounded corners.
 keywords: css, round corners, javascript, images

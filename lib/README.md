@@ -14,7 +14,7 @@ Markdown add-ons for the Eleventy build that keep pages looking the way they did
 
 - Code blocks keep the Pygments class names (`k`, `s2`, `nt` and so on), because `css/code.css` styles those and not Prism's.
 
-- Heading ids follow kramdown's rules, so existing `#anchor` links into old pages still land.
+- Heading ids follow kramdown's rules, so existing `#anchor` links into the pages on the site still land.
 
 ## Gotchas
 
