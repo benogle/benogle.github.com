@@ -3,7 +3,7 @@ layout: post
 title: "REMPL: push playlists to remote WinAMP install"
 status: publish
 type: post
-published: true
+published: false
 archived: true
 description: REMPL is a script that will push pls and m3u playlists to a remote WinAMP instance running the AjaxAMP plugin.
 keywords: rempl, ben ogle, winamp, ajaxamp, remote playlist, pls, m3u

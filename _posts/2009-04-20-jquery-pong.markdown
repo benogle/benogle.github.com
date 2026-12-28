@@ -3,7 +3,7 @@ layout: post
 title: jQuery pong
 status: publish
 type: post
-published: true
+published: false
 archived: true
 description: jQuery pong is a jQuery pong game plugin!
 keywords: jquery, pong, javascript, plugin

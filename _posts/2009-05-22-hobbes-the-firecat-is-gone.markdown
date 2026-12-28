@@ -3,7 +3,7 @@ layout: post
 title: Hobbes the firecat is gone :(
 status: publish
 type: post
-published: true
+published: false
 archived: true
 description: My cat effin died.
 keywords: hobbes
